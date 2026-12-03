@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# CoCalc
+*.sage-jupyter2
+.*.sage-jupyter2
+
+# OS
+.DS_Store
